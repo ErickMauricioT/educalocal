@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Primeiros Passos no Uso do Computador",
+    "description": "Aprenda a usar o computador, mouse, teclado e funções básicas para o dia a dia.",
+    "link": "https://www.youtube.com/watch?v=0Pp8fkGAB2M",
+    "category": "Inclusão Digital"
+  },
+  {
+    "title": "Navegação Segura na Internet",
+    "description": "Entenda como acessar sites, pesquisar informações e evitar golpes online.",
+    "link": "https://www.youtube.com/watch?v=9fNHAD7ZDL4",
+    "category": "Cidadania Digital"
+  },
+  {
+    "title": "Matemática Essencial para o Cotidiano",
+    "description": "Operações básicas e raciocínio lógico aplicados à vida prática.",
+    "link": "https://www.youtube.com/watch?v=3UwD3tt90T8",
+    "category": "Educação"
+  },
+  {
+  "title": "Como Criar um Currículo Simples e Eficiente",
+  "description": "Aprenda a montar currículo claro e profissional para o primeiro emprego.",
+  "link": "https://www.youtube.com/results?search_query=como+fazer+curriculo+primeiro+emprego",
+  "category": "Empregabilidade"
+},
+{
+  "title": "Dicas para Conseguir o Primeiro Emprego",
+  "description": "Orientações práticas para entrevistas e inserção no mercado de trabalho.",
+  "link": "https://www.youtube.com/results?search_query=dicas+para+primeiro+emprego+entrevista",
+  "category": "Mercado de Trabalho"
+},
+{
+  "title": "Como Organizar os Estudos e Aprender Melhor",
+  "description": "Métodos simples para estudar com foco e melhorar o aprendizado.",
+  "link": "https://www.youtube.com/results?search_query=como+organizar+os+estudos+produtividade",
+  "category": "Aprendizagem"
+}
+]

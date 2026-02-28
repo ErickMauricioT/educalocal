@@ -1,0 +1,4 @@
+﻿O EducaLocal é uma aplicação web que reúne conteúdos educacionais gratuitos de forma organizada e acessível.
+A interface foi desenvolvida em HTML, CSS e JavaScript e o backend em Node.js serve os dados por meio de uma API simples.
+Os materiais são estruturados em JSON e exibidos em cartões, permitindo busca rápida e navegação intuitiva.
+O objetivo é facilitar o acesso à educação digital e apoiar o desenvolvimento de habilidades básicas para o mercado de trabalho.
